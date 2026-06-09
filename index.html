@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Visionaries Network</title>
+    <meta name="description" content="A community of builders, innovators, developers, and future leaders creating impact through technology.">
+
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background:#0f172a;
+            color:white;
+            line-height:1.6;
+        }
+
+        .container{
+            width:90%;
+            max-width:1200px;
+            margin:auto;
+        }
+
+        header{
+            padding:20px 0;
+            position:sticky;
+            top:0;
+            background:#0f172a;
+            border-bottom:1px solid rgba(255,255,255,0.1);
+        }
+
+        nav{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        .logo{
+            font-size:1.5rem;
+            font-weight:bold;
+        }
+
+        .nav-links{
+            display:flex;
+            gap:20px;
+        }
+
+        .nav-links a{
+            color:white;
+            text-decoration:none;
+        }
+
+        .hero{
+            min-height:90vh;
+            display:flex;
+            align-items:center;
+            text-align:center;
+        }
+
+        .hero-content{
+            width:100%;
+        }
+
+        .hero h1{
+            font-size:3.5rem;
+            margin-bottom:20px;
+        }
+
+        .hero p{
+            max-width:700px;
+            margin:auto;
+            font-size:1.2rem;
+            color:#cbd5e1;
+        }
+
+        .buttons{
+            margin-top:30px;
+        }
+
+        .btn{
+            display:inline-block;
+            padding:14px 28px;
+            margin:10px;
+            border-radius:8px;
+            text-decoration:none;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        .btn-primary{
+            background:#2563eb;
+            color:white;
+        }
+
+        .btn-secondary{
+            border:1px solid white;
+            color:white;
+        }
+
+        section{
+            padding:80px 0;
+        }
+
+        .section-title{
+            text-align:center;
+            margin-bottom:40px;
+            font-size:2rem;
+        }
+
+        .grid{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:25px;
+        }
+
+        .card{
+            background:#1e293b;
+            padding:25px;
+            border-radius:12px;
+        }
+
+        .card h3{
+            margin-bottom:15px;
+        }
+
+        .vision{
+            text-align:center;
+            max-width:800px;
+            margin:auto;
+        }
+
+        .cta{
+            text-align:center;
+            background:#1e293b;
+        }
+
+        footer{
+            text-align:center;
+            padding:30px;
+            border-top:1px solid rgba(255,255,255,0.1);
+        }
+
+        @media(max-width:768px){
+            .hero h1{
+                font-size:2.5rem;
+            }
+
+            .nav-links{
+                display:none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <nav>
+            <div class="logo">TVN</div>
+
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#mission">Mission</a>
+                <a href="#vision">Vision</a>
+                <a href="#join">Join</a>
+            </div>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <div class="hero-content">
+            <h1>Building the Future Through Technology</h1>
+
+            <p>
+                Tech Visionaries Network is a community of builders,
+                innovators, developers, entrepreneurs, and future leaders
+                using technology to create meaningful impact.
+            </p>
+
+            <div class="buttons">
+                <a href="#join" class="btn btn-primary">Join the Network</a>
+                <a href="#vision" class="btn btn-secondary">Our Vision</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="about">
+    <div class="container">
+        <h2 class="section-title">About Us</h2>
+
+        <p style="text-align:center; max-width:800px; margin:auto;">
+            Tech Visionaries Network is a growing ecosystem where ambitious
+            individuals learn, collaborate, innovate, and build solutions
+            that shape the future.
+        </p>
+    </div>
+</section>
+
+<section id="mission">
+    <div class="container">
+        <h2 class="section-title">What We Do</h2>
+
+        <div class="grid">
+
+            <div class="card">
+                <h3>Learn</h3>
+                <p>
+                    Explore software development, AI, entrepreneurship,
+                    design, and emerging technologies.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Build</h3>
+                <p>
+                    Turn ideas into real projects and gain practical
+                    experience through execution.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Connect</h3>
+                <p>
+                    Meet developers, founders, creators, and innovators
+                    from different backgrounds.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Innovate</h3>
+                <p>
+                    Create solutions that address real-world challenges
+                    and opportunities.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section id="vision">
+    <div class="container">
+        <h2 class="section-title">Our Vision</h2>
+
+        <div class="vision">
+            <p>
+                To become one of Africa's leading communities for
+                technology innovation, talent development, collaboration,
+                and impact-driven problem solving.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="cta" id="join">
+    <div class="container">
+        <h2>Join the Movement</h2>
+
+        <p style="margin:20px 0;">
+            The future is built by those who dare to imagine it.
+            Become part of a community shaping tomorrow through technology.
+        </p>
+
+        <a href="https://t.me/yourcommunity" class="btn btn-primary">
+            Join Community
+        </a>
+    </div>
+</section>
+
+<footer>
+    <p>
+        © 2026 Tech Visionaries Network. All Rights Reserved.
+    </p>
+</footer>
+
+<script>
+    console.log("Tech Visionaries Network");
+</script>
+
+</body>
+</html>
